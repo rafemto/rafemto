@@ -8,7 +8,6 @@
 ## 💻 Desarrollo de software
 - Aplicaciones móviles (Android) pensadas para tus usuarios
 - Sitios y aplicaciones web que presentan y venden tu oferta
-- Videojuegos y experiencias interactivas que enganchan
 - Automatización de procesos y tareas repetitivas para ahorrar tiempo
 
 ## 🎬 Contenido y comunicación
