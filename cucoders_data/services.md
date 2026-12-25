@@ -30,3 +30,4 @@
 - rafarosev@gmail.com
 
 **Cuéntame qué quieres lograr y lo llevamos al siguiente nivel.**
+*Extra secundario: también puedo apoyar con videojuegos, como complemento.*
