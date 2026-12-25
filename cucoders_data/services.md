@@ -30,5 +30,3 @@
 - rafarosev@gmail.com
 
 **Cuéntame qué quieres lograr y lo llevamos al siguiente nivel.**
-
-_Y, como extra secundario, también desarrollo videojuegos._
