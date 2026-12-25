@@ -32,5 +32,3 @@ Creo webs atractivas y apps útiles, automatizo tareas repetitivas, te ayudo a b
 - 📩 rafarosev@gmail.com
 
 **¿Tienes un negocio o un proyecto en mente? Escríbeme y lo llevamos al siguiente nivel.**
-
-_Y, como extra secundario, también desarrollo videojuegos._
