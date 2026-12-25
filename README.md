@@ -27,4 +27,3 @@ Desarrollo soluciones digitales de principio a fin: aplicaciones móviles, sitio
 ## Contacto
 
 - GitHub: [@rafemto](https://github.com/rafemto)
-- CuCoders: [cucoders.dev](https://cucoders.dev/perfil/)
