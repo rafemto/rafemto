@@ -1,16 +1,25 @@
-## Hi there 👋
+# Rafael Montero Fonseca
 
-<!--
-**rafemto/rafemto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Ingeniero informático · La Habana, Cuba · Disponible para trabajo remoto**
 
-Here are some ideas to get you started:
+Desarrollo soluciones digitales de principio a fin: aplicaciones móviles, sitios y aplicaciones web, videojuegos y herramientas de automatización. También apoyo a equipos y clientes en ventas y trabajo comercial, promoción, edición de contenido y clipping, redacción y traducción español–inglés.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Áreas de trabajo
+
+- 📱 Desarrollo móvil (Android)
+- 🌐 Desarrollo web
+- 🎮 Desarrollo de videojuegos
+- ⚙️ Automatización de procesos y tareas
+- 🤝 Ventas, promoción y atención comercial
+- 🎬 Edición de contenido y clipping para redes sociales
+- ✍️ Redacción y traducción español–inglés
+
+## Disponibilidad
+
+- 🌍 Trabajo remoto desde La Habana, Cuba
+- 💼 Abierto a proyectos freelance, colaboraciones y oportunidades remotas
+
+## Contacto
+
+- GitHub: [@rafemto](https://github.com/rafemto)
+- CuCoders: [cucoders.dev](https://cucoders.dev/perfil/)
