@@ -24,6 +24,3 @@ Desarrollo soluciones digitales de principio a fin: aplicaciones móviles, sitio
 - 🌍 Trabajo remoto desde La Habana, Cuba
 - 💼 Abierto a proyectos freelance, colaboraciones y oportunidades remotas
 
-## Contacto
-
-- GitHub: [@rafemto](https://github.com/rafemto)
