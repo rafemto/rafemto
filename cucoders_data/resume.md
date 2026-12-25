@@ -2,7 +2,7 @@
 
 **Ventas + desarrollo de software para llevar negocios al siguiente nivel.**
 
-Ingeniero informático radicado en La Habana, Cuba, disponible para trabajo remoto. Combino criterio comercial y capacidad técnica: entiendo qué necesita vender un negocio y construyo la solución digital que lo impulsa — aplicaciones móviles, sitios y plataformas web, videojuegos y automatización de procesos.
+Ingeniero informático radicado en La Habana, Cuba, disponible para trabajo remoto. Combino criterio comercial y capacidad técnica: entiendo qué necesita vender un negocio y construyo la solución digital que lo impulsa — aplicaciones móviles, sitios y plataformas web y automatización de procesos.
 
 Esa misma visión comercial la aplico a la creación y edición de contenido y clipping para redes, la redacción y la traducción español–inglés (inglés nivel B1), para que cada proyecto no solo funcione: también comunique, atraiga clientes y venda.
 
@@ -13,7 +13,6 @@ Esa misma visión comercial la aplico a la creación y edición de contenido y c
 - Ventas, promoción y atención comercial orientadas a resultados
 - Desarrollo móvil (Android)
 - Desarrollo web
-- Desarrollo de videojuegos
 - Automatización de procesos y tareas
 - Creación y edición de contenido y clipping para redes sociales
 - Redacción y traducción español–inglés (inglés nivel B1)
