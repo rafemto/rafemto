@@ -1,20 +1,21 @@
 # Rafael Montero Fonseca
 
-**Ventas + desarrollo de software para llevar negocios al siguiente nivel**
+**Soluciono problemas de tu negocio con software: ventas + tecnología para llevarlo al siguiente nivel**
 
-Ingeniero informático en La Habana, Cuba, disponible para trabajo remoto. Mi propuesta es simple: combino visión comercial y capacidad técnica para que tu negocio venda más y funcione mejor. Entiendo qué necesita tu cliente y construyo la solución digital que lo convierte: aplicaciones móviles, sitios y plataformas web, videojuegos y automatización de procesos.
+¿Tu negocio pierde tiempo, clientes u oportunidades por procesos desordenados? Soy ingeniero informático en La Habana, Cuba, disponible para trabajo remoto, y convierto esos problemas en soluciones digitales que venden y funcionan mejor.
 
-Y como un buen producto necesita comunicarse, también creo y edito contenido y clipping para redes sociales, redacto textos comerciales y traduzco español–inglés (inglés nivel B1). Un solo aliado para desarrollar, promocionar y vender.
+Creo webs atractivas y apps útiles, automatizo tareas repetitivas, te ayudo a buscar y organizar clientes y a ordenar tus procesos para que trabajes con más control y menos esfuerzo. Y como un buen producto también necesita comunicarse, creo contenido y clipping, redacto textos comerciales y traduzco español–inglés (nivel B1). Un solo aliado para construir, promocionar y vender.
 
 ## Qué puedo hacer por tu negocio
 
-- 🤝 **Ventas y promoción:** atención comercial y estrategia para atraer y convertir clientes.
-- 📱 **Apps móviles (Android):** aplicaciones útiles, rápidas y pensadas para tus usuarios.
-- 🌐 **Webs y plataformas:** sitios y aplicaciones web que presentan y venden tu oferta.
-- 🎮 **Videojuegos:** experiencias interactivas que enganchan a tu audiencia.
-- ⚙️ **Automatización:** procesos y tareas repetitivas resueltos para ahorrar tiempo.
-- 🎬 **Contenido y clipping:** edición para redes sociales que amplifica tu alcance.
-- ✍️ **Redacción y traducción ES–EN:** textos claros en español e inglés (nivel B1).
+- 🚀 **Soluciones de software:** herramientas a medida para resolver problemas reales de tu negocio.
+- 🌐 **Webs atractivas:** sitios y plataformas que presentan tu oferta y convierten visitas en clientes.
+- 📱 **Apps móviles:** aplicaciones útiles, rápidas y pensadas para tus usuarios.
+- ⚙️ **Automatización:** menos tareas repetitivas, más tiempo para lo importante.
+- 🎯 **Clientes y procesos:** búsqueda y organización de clientes, y procesos claros y ordenados.
+- 🎬 **Contenido y clipping:** piezas para redes sociales que amplifican tu alcance.
+- ✍️ **Redacción y traducción ES–EN:** textos claros y comerciales en español e inglés (nivel B1).
+- 🤝 **Ventas + software:** visión comercial y capacidad técnica para llevar tu negocio al siguiente nivel.
 
 ## Idiomas
 
@@ -31,3 +32,5 @@ Y como un buen producto necesita comunicarse, también creo y edito contenido y 
 - 📩 rafarosev@gmail.com
 
 **¿Tienes un negocio o un proyecto en mente? Escríbeme y lo llevamos al siguiente nivel.**
+
+_Y, como extra secundario, también desarrollo videojuegos._
