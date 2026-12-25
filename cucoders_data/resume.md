@@ -29,3 +29,4 @@ Esa misma visión comercial la aplico a la creación y edición de contenido y c
 - rafarosev@gmail.com
 
 ## 🔗 Referencias disponibles a petición
+*Extra secundario: también puedo apoyar con videojuegos, como complemento.*
